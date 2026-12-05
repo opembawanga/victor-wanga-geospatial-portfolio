@@ -740,32 +740,226 @@ footer p {
 
   </div>
 </section>
+
 <section id="lapsset" class="page">
-<div class="page-title"><div class="kicker">Featured technical case study · Lamu County, Kenya</div><h1>GIS and Remote Sensing for Environmental Baseline Assessment</h1><p>Proposed LAPSSET Corridor Oil Refinery Project — Bargoni–Noju area, Lamu County, Kenya.</p></div>
-<div class="callout"><strong>Academic scope and limitation:</strong> This is an undergraduate EIA assignment and spatial baseline assessment. It is not a NEMA-approved assessment, statutory clearance, cadastral survey or confirmation of an approved construction footprint. The historical planning geometry is an indicative spatial reference.</div>
-<div class="projectmeta">
-<div class="card"><div class="kicker">Role</div><strong>Group Leader</strong><br><span class="small">GIS & Remote Sensing Specialist, Group 5</span></div>
-<div class="card"><div class="kicker">Study area</div><strong>Lamu County</strong><br><span class="small">Bargoni–Noju coastal area, Kenya</span></div>
-<div class="card"><div class="kicker">Toolchain</div><strong>QGIS · PyQGIS · GEE</strong><br><span class="small">GDAL/OGR · Sentinel-2 · DEM · LULC</span></div>
-</div>
-<div class="sectionhead"><h2>Project overview</h2></div>
-<div class="card"><p>The project applies GIS and remote sensing to establish a spatial baseline for environmental assessment in the proposed refinery study area. The workflow integrates administrative and planning reference data, satellite imagery, elevation, land-cover information, hydrography, settlements, infrastructure and coastal environmental datasets.</p></div>
-<div class="sectionhead"><h2>Spatial workflow</h2></div>
-<div class="grid two">
-<div class="card"><h3>1. Data acquisition and preparation</h3><p>Compile and assess spatial datasets; standardise coordinate reference systems; inspect geometry and attribute quality; define the study-area boundary and analytical extent.</p></div>
-<div class="card"><h3>2. Terrain and environmental analysis</h3><p>Process elevation and slope; derive Sentinel-2 NDVI and NDWI; interpret land-cover patterns and environmental sensitivity indicators.</p></div>
-<div class="card"><h3>3. Infrastructure and coastal context</h3><p>Review settlement, buildings, roads, hydrography and mangrove datasets to support spatial context and baseline interpretation.</p></div>
-<div class="card"><h3>4. Cartography and quality assurance</h3><p>Develop thematic map layouts, document sources and limitations, check spatial outputs and communicate findings in an academic EIA context.</p></div>
-</div>
-<div class="sectionhead"><h2>Key reported spatial outputs</h2><p>Values below are reported project outputs; they should be interpreted within the datasets, dates, processing methods and limitations documented in the technical report.</p></div>
-<div class="grid">
-<div class="card"><div class="stat">604,702 ha</div><div class="statlabel">Administrative analysis extent (reported union area)</div></div>
-<div class="card"><div class="stat">80.724%</div><div class="statlabel">Area with slope between 0° and 2°</div></div>
-<div class="card"><div class="stat">4,242 ha</div><div class="statlabel">Global Mangrove Watch 2025 mapped area (reported)</div></div>
-<div class="card"><div class="stat">39,858</div><div class="statlabel">OpenStreetMap building features (reported)</div></div>
-<div class="card"><div class="stat">3,527.6 km</div><div class="statlabel">Mapped road network length (reported)</div></div>
-<div class="card"><div class="stat">292</div><div class="statlabel">HydroRIVERS stream features (reported)</div></div>
-</div>
+
+    <div class="page-title">
+        <div class="kicker">Featured technical case study · Lamu County, Kenya</div>
+        <h2>GIS and Remote Sensing for Environmental Baseline Assessment</h2>
+        <p>
+            Proposed LAPSSET Corridor Oil Refinery Project —
+            Bargoni–Noju Area, Lamu County, Kenya.
+        </p>
+    </div>
+
+    <div class="hero">
+        <div class="tagline">Environmental GIS · Remote Sensing · Spatial Analysis</div>
+        <h2>Establishing a Spatial Environmental Baseline</h2>
+        <p>
+            An applied GIS and remote sensing assessment examining
+            the environmental and geographical characteristics of
+            the proposed LAPSSET oil refinery project area in Lamu County.
+        </p>
+        <p>
+            <a href="#" onclick="showPage('maps');return false">Explore the spatial maps →</a>
+        </p>
+    </div>
+
+    <div class="note">
+        <strong>Academic scope:</strong>
+        This is an undergraduate Environmental Impact Assessment
+        group assignment and an academic spatial baseline assessment.
+        It is not a statutory Environmental Impact Assessment report,
+        regulatory approval or cadastral survey.
+    </div>
+
+    <h3 class="sectionhead">Project Information</h3>
+
+    <div class="grid two">
+        <div class="card">
+            <h3>Project</h3>
+            <p>Proposed LAPSSET Corridor Oil Refinery Project</p>
+            <p><strong>Location:</strong> Bargoni–Noju Area, Lamu County, Kenya</p>
+            <p><strong>Study context:</strong> Environmental baseline assessment</p>
+        </div>
+
+        <div class="card">
+            <h3>Individual Contribution</h3>
+            <p><strong>Role:</strong> Group Leader and GIS & Remote Sensing Specialist</p>
+            <p><strong>Team:</strong> Group 5</p>
+            <p><strong>Institution:</strong> Pwani University</p>
+            <p><strong>Programme:</strong> BSc Geography and GIS</p>
+        </div>
+    </div>
+
+    <h3 class="sectionhead">Technical Approach</h3>
+
+    <div class="grid">
+        <div class="card">
+            <h3>GIS and Spatial Analysis</h3>
+            <p>
+                Spatial data preparation, coordinate reference system
+                management, administrative analysis, terrain assessment
+                and infrastructure mapping.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Remote Sensing</h3>
+            <p>
+                Satellite imagery analysis, vegetation assessment,
+                water-index analysis and land use and land cover
+                characterisation.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Environmental Baseline</h3>
+            <p>
+                Assessment of terrain, drainage, mangroves,
+                settlements, infrastructure and environmentally
+                sensitive features.
+            </p>
+        </div>
+    </div>
+
+    <h3 class="sectionhead">Technology and Data Workflow</h3>
+
+    <div class="grid two">
+        <div class="card">
+            <h3>Software and Technologies</h3>
+            <ul>
+                <li>QGIS 3.34 LTR and later versions</li>
+                <li>Python and PyQGIS</li>
+                <li>Google Earth Engine</li>
+                <li>GDAL/OGR</li>
+                <li>Microsoft Excel and report preparation tools</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Spatial Data Sources</h3>
+            <ul>
+                <li>Sentinel-2 satellite imagery</li>
+                <li>Digital Elevation Model data</li>
+                <li>Dynamic World land cover data</li>
+                <li>Global Mangrove Watch</li>
+                <li>OpenStreetMap infrastructure data</li>
+                <li>HydroRIVERS drainage data</li>
+            </ul>
+        </div>
+    </div>
+
+    <h3 class="sectionhead">Spatial Analysis Workflow</h3>
+
+    <div class="grid">
+        <div class="card">
+            <h3>01. Data Acquisition</h3>
+            <p>
+                Acquisition and organisation of satellite imagery,
+                terrain data, administrative boundaries and
+                environmental datasets.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>02. Data Processing</h3>
+            <p>
+                Image filtering, reprojection, clipping, spatial
+                data cleaning and preparation of analysis layers.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>03. Spatial Analysis</h3>
+            <p>
+                Terrain modelling, vegetation indices, water indices,
+                land cover analysis and infrastructure assessment.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>04. Cartographic Output</h3>
+            <p>
+                Map production, spatial interpretation, quality
+                checks and preparation of environmental baseline
+                visualisations.
+            </p>
+        </div>
+    </div>
+
+    <h3 class="sectionhead">Key Spatial Findings</h3>
+
+    <p>
+        The following figures represent reported outputs from the
+        spatial analysis conducted for the academic study.
+    </p>
+
+    <div class="metrics">
+        <div class="metric">
+            <strong>604,702 ha</strong>
+            <span>Administrative analysis extent</span>
+        </div>
+
+        <div class="metric">
+            <strong>80.724%</strong>
+            <span>Area with slope between 0° and 2°</span>
+        </div>
+
+        <div class="metric">
+            <strong>4,242 ha</strong>
+            <span>Global Mangrove Watch 2025 extent</span>
+        </div>
+
+        <div class="metric">
+            <strong>39,858</strong>
+            <span>OpenStreetMap building features</span>
+        </div>
+
+        <div class="metric">
+            <strong>3,527.60 km</strong>
+            <span>Mapped road network length</span>
+        </div>
+
+        <div class="metric">
+            <strong>292</strong>
+            <span>HydroRIVERS stream features</span>
+        </div>
+    </div>
+
+    <h3 class="sectionhead">Spatial Outputs</h3>
+
+    <div class="card">
+        <h3>Environmental Baseline Maps</h3>
+        <p>
+            The project generated thematic maps covering project
+            location, administrative context, elevation, slope,
+            land use and land cover, environmental sensitivity,
+            settlement infrastructure, vegetation and water indices.
+        </p>
+        <button class="btn" onclick="showPage('maps')">
+            Explore All Maps
+        </button>
+    </div>
+
+    <h3 class="sectionhead">Professional Relevance</h3>
+
+    <div class="card">
+        <p>
+            This project demonstrates the application of geospatial
+            technologies to environmental assessment, spatial data
+            processing, remote sensing interpretation and
+            evidence-based environmental planning.
+        </p>
+        <p>
+            It also demonstrates individual technical responsibility
+            for GIS and remote sensing outputs within a multidisciplinary
+            undergraduate assessment team.
+        </p>
+    </div>
+
+</section>
+
 
 
 
