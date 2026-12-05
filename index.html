@@ -1201,12 +1201,46 @@ footer p {
 </section>
 </main>
 <footer><strong>Victor Wanga Opemba</strong> · Aspiring Geospatial Solutions Engineer<br>Geography · GIS · Remote Sensing · Spatial Data Engineering<br><span class="small" style="color:#b9cbd7">Pwani University, Kenya</span></footer>
+
 <script>
-function showPage(id){
- document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
- document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id || (id==='lapsset'&&b.dataset.page==='projects')));
- window.scrollTo({top:0,behavior:'smooth'});
+function showPage(id) {
+    const pages = document.querySelectorAll('.page');
+    const buttons = document.querySelectorAll('nav button[data-page]');
+
+    const target = document.getElementById(id);
+
+    if (!target || !target.classList.contains('page')) {
+        console.error('Page not found:', id);
+        return;
+    }
+
+    pages.forEach(page => {
+        page.classList.toggle('active', page.id === id);
+    });
+
+    buttons.forEach(button => {
+        const isActive =
+            button.dataset.page === id ||
+            (id === 'lapsset' && button.dataset.page === 'projects');
+
+        button.classList.toggle('active', isActive);
+    });
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
 }
-document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+
+window.showPage = showPage;
+
+document.addEventListener('click', function(event) {
+    const button = event.target.closest('nav button[data-page]');
+
+    if (!button) return;
+
+    showPage(button.dataset.page);
+});
 </script>
+
 </body></html>
