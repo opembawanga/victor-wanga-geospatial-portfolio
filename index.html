@@ -317,7 +317,61 @@ footer{background:var(--navy);color:#d4e0e8;padding:28px 22px;text-align:center;
 <div class="card"><div class="stat">292</div><div class="statlabel">HydroRIVERS stream features (reported)</div></div>
 </div>
 
-<div class="map-gallery">
+<div class="map-gallery
+.map-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    margin: 25px auto;
+    align-items: stretch;
+}
+
+.map-gallery figure {
+    margin: 0;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #dce3e8;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.map-gallery img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background: #f5f7f9;
+    border-radius: 6px;
+}
+
+.map-gallery figcaption {
+    padding: 12px 4px 4px;
+    color: #0F2642;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+    font-weight: 600;
+}
+
+@media (max-width: 900px) {
+    .map-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .map-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .map-gallery img {
+        height: 280px;
+    }
+}
+">
 
   <figure>
     <img src="assets/maps/Figure_2_2_LAPSSET_Refinery_Location_Map.png" alt="LAPSSET Refinery Location Map">
