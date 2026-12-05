@@ -1398,11 +1398,11 @@ footer p {
 </main>
 <footer><strong>Victor Wanga Opemba</strong> · Aspiring Geospatial Solutions Engineer<br>Geography · GIS · Remote Sensing · Spatial Data Engineering<br><span class="small" style="color:#b9cbd7">Pwani University, Kenya</span></footer>
 
+
 <script>
 function showPage(id) {
     const pages = document.querySelectorAll('.page');
     const buttons = document.querySelectorAll('nav button[data-page]');
-
     const target = document.getElementById(id);
 
     if (!target || !target.classList.contains('page')) {
@@ -1437,6 +1437,61 @@ document.addEventListener('click', function(event) {
 
     showPage(button.dataset.page);
 });
+
+/* REMOVE VISIBLE DASH CHARACTERS */
+
+function removeVisibleDashes() {
+
+    const dashPattern = /[\u002D\u2010-\u2015\u2212]/g;
+
+    const walker = document.createTreeWalker(
+        document.body,
+        NodeFilter.SHOW_TEXT
+    );
+
+    let node;
+
+    while (node = walker.nextNode()) {
+
+        if (node.parentElement.closest('script, style')) {
+            continue;
+        }
+
+        node.nodeValue = node.nodeValue
+            .replace(dashPattern, ' ')
+            .replace(/\s{2,}/g, ' ');
+    }
+
+    /* Clean image alternative text and other visible labels */
+
+    document.querySelectorAll('[alt], [title], [aria-label]').forEach(element => {
+
+        ['alt', 'title', 'aria-label'].forEach(attribute => {
+
+            if (element.hasAttribute(attribute)) {
+
+                element.setAttribute(
+                    attribute,
+                    element.getAttribute(attribute).replace(dashPattern, ' ')
+                );
+
+            }
+
+        });
+
+    });
+
+    /* Clean page description metadata */
+
+    const description = document.querySelector('meta[name="description"]');
+
+    if (description) {
+        description.content = description.content.replace(dashPattern, ' ');
+    }
+}
+
+removeVisibleDashes();
 </script>
+
 
 </body></html>
