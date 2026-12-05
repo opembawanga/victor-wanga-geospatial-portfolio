@@ -1,0 +1,1 @@
+Add your nine exported map images here. See README.txt and the LAPSSET case study map gallery in index.html.
