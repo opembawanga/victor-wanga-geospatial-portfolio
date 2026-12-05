@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Victor Wanga Opemba — Geography, GIS, remote sensing and geospatial solutions portfolio.">
+<title>Victor Wanga Opemba | Geospatial Portfolio</title>
+<style>
+:root{--navy:#0f2642;--teal:#136c80;--green:#2e7356;--ink:#172536;--muted:#637386;--paper:#f4f7fa;--line:#dce4eb;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:20;background:rgba(15,38,66,.97);color:#fff;box-shadow:0 4px 20px #07182b22}
+.navwrap{max-width:1180px;margin:auto;padding:0 22px;display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}
+.brand{font-weight:800;letter-spacing:.02em;font-size:1rem;color:white}.brand small{display:block;color:#b7d6df;font-weight:500;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+nav{display:flex;flex-wrap:wrap;gap:5px}nav button{border:0;background:transparent;color:#dce8ef;padding:10px 11px;border-radius:7px;font-weight:650;cursor:pointer;font-size:.88rem}nav button:hover,nav button.active{background:#ffffff1b;color:white}
+main{max-width:1180px;margin:auto;padding:34px 22px 70px}.page{display:none}.page.active{display:block;animation:fade .25s ease}@keyframes fade{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}
+.hero{background:linear-gradient(120deg,#0f2642 0%,#136c80 72%,#2e7356 140%);color:white;border-radius:22px;padding:64px clamp(24px,6vw,76px);position:relative;overflow:hidden;min-height:390px;display:flex;align-items:center}
+.hero:after{content:"";position:absolute;width:390px;height:390px;border:1px solid #ffffff26;border-radius:50%;right:-90px;top:-120px;box-shadow:0 0 0 35px #ffffff0a,0 0 0 75px #ffffff08}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;color:#b7dce2;font-size:.76rem;font-weight:800}.hero h1{font-size:clamp(2.4rem,6vw,4.7rem);line-height:1.04;max-width:760px;margin:12px 0 18px;letter-spacing:-.045em}.hero p{max-width:680px;color:#e2edf2;font-size:1.12rem}.tagline{font-weight:700;color:#fff!important;letter-spacing:.02em}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-block;padding:12px 18px;border-radius:8px;font-weight:750;background:white;color:var(--navy)}.btn.outline{background:transparent;border:1px solid #ffffff88;color:white}
+.sectionhead{margin:42px 0 18px}.sectionhead h2{font-size:1.8rem;line-height:1.2;color:var(--navy);margin:0 0 7px}.sectionhead p{margin:0;color:var(--muted);max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 8px 25px #102b4410}.card h3{color:var(--navy);margin:0 0 8px;font-size:1.12rem}.card p{margin:0;color:#536477}.kicker{font-size:.74rem;text-transform:uppercase;letter-spacing:.13em;font-weight:800;color:var(--green)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.pill{font-size:.8rem;background:#eaf2f5;color:#245b6b;padding:5px 10px;border-radius:30px;font-weight:700}
+.stat{font-size:1.8rem;color:var(--teal);font-weight:850;line-height:1.2}.statlabel{font-size:.84rem;color:var(--muted)}
+.page-title{background:white;border:1px solid var(--line);border-radius:16px;padding:28px 30px;margin-bottom:24px}.page-title .kicker{margin-bottom:5px}.page-title h1{margin:0;color:var(--navy);font-size:2.2rem;line-height:1.2}.page-title p{color:var(--muted);margin:8px 0 0;max-width:850px}
+.callout{border-left:4px solid var(--teal);background:#eaf3f5;padding:16px 19px;border-radius:0 10px 10px 0;margin:20px 0;color:#29485a}
+.mapbox{border:1px dashed #9eb3c2;background:linear-gradient(135deg,#eef3f6,#e4edf0);border-radius:12px;min-height:170px;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;color:#526a7a}.mapbox strong{display:block;color:var(--navy);margin-bottom:4px}
+.projectmeta{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.projectmeta .card{padding:16px}
+ul.clean{padding-left:20px;color:#536477}ul.clean li{margin:6px 0}
+.resource{display:flex;justify-content:space-between;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding:13px 0}.resource:last-child{border:0}
+footer{background:var(--navy);color:#d4e0e8;padding:28px 22px;text-align:center;font-size:.88rem}footer strong{color:white}
+.small{font-size:.86rem;color:var(--muted)}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.navwrap{align-items:flex-start;flex-direction:column;padding-top:13px;padding-bottom:12px}nav{width:100%;overflow-x:auto;flex-wrap:nowrap}nav button{white-space:nowrap}.hero{min-height:340px}}
+@media(max-width:580px){.grid,.grid.two,.projectmeta{grid-template-columns:1fr}.hero{padding:38px 23px}.hero h1{font-size:2.65rem}main{padding:20px 14px 50px}.page-title{padding:22px}.page-title h1{font-size:1.8rem}}
+</style>
+</head>
+<body>
+<header><div class="navwrap">
+<a class="brand" href="#" onclick="showPage('home');return false">VICTOR WANGA OPEMBA<small>Geospatial Portfolio</small></a>
+<nav aria-label="Main navigation">
+<button class="active" data-page="home">Home</button><button data-page="about">About</button><button data-page="projects">Projects</button><button data-page="geospatial">GIS & Remote Sensing</button><button data-page="maps">Maps</button><button data-page="resources">Code & Resources</button><button data-page="contact">Skills & Contact</button>
+</nav></div></header>
+<main>
+<section id="home" class="page active">
+<div class="hero"><div>
+<div class="eyebrow">Geography · GIS · Earth Observation</div>
+<h1>Victor Wanga Opemba</h1>
+<p class="tagline">Aspiring Geospatial Solutions Engineer</p>
+<p>Applying geographic thinking, spatial data engineering and Earth observation to understand places, analyse environmental systems and communicate evidence through maps and geospatial technology.</p>
+<p class="tagline">Collect accurately. Process systematically. Communicate spatially.</p>
+<div class="actions"><a class="btn" href="#" onclick="showPage('projects');return false">Explore projects</a><a class="btn outline" href="#" onclick="showPage('contact');return false">View competencies</a></div>
+</div></div>
+<div class="sectionhead"><h2>Featured work</h2><p>Selected academic, technical and applied geospatial initiatives.</p></div>
+<div class="grid">
+<article class="card"><div class="kicker">GIS · Remote sensing · EIA</div><h3>LAPSSET Lamu Environmental Baseline</h3><p>Spatial baseline assessment supporting an academic Environmental Impact Assessment for a proposed oil refinery in the Bargoni–Noju area, Lamu County.</p><div class="pills"><span class="pill">QGIS</span><span class="pill">PyQGIS</span><span class="pill">Google Earth Engine</span></div><p style="margin-top:16px"><a href="#" onclick="showPage('lapsset');return false">Open case study →</a></p></article>
+<article class="card"><div class="kicker">Ocean technology · Spatial systems</div><h3>SeaGuard Kilifi</h3><p>A concept and prototype initiative exploring location-enabled distress alerting for artisanal fishers operating offshore, complementing existing emergency response channels.</p><div class="pills"><span class="pill">GPS</span><span class="pill">IoT</span><span class="pill">Spatial design</span></div></article>
+<article class="card"><div class="kicker">Field mapping · GIS</div><h3>Field Data and Environmental Mapping</h3><p>Experience supporting GPS-based field data collection, farm boundary mapping, spatial data processing and cartographic communication.</p><div class="pills"><span class="pill">GPS</span><span class="pill">QGIS</span><span class="pill">PyQGIS</span></div></article>
+</div>
+<div class="sectionhead"><h2>Technical focus</h2></div>
+<div class="grid">
+<div class="card"><div class="stat">GIS</div><div class="statlabel">Spatial analysis and cartography</div></div>
+<div class="card"><div class="stat">EO</div><div class="statlabel">Satellite remote sensing</div></div>
+<div class="card"><div class="stat">Python</div><div class="statlabel">Geospatial automation and data workflows</div></div>
+</div>
+</section>
+
+<section id="about" class="page">
+<div class="page-title"><div class="kicker">Profile</div><h1>About Me</h1><p>Geography and GIS student developing practical capability across spatial analysis, Earth observation and geospatial technology.</p></div>
+<div class="grid two">
+<div class="card"><h3>Academic background</h3><p><strong>Bachelor of Science in Geography and GIS</strong><br>Pwani University, Kenya<br>Third-year undergraduate student; expected graduation 2028.</p></div>
+<div class="card"><h3>Professional direction</h3><p>Aspiring Geospatial Solutions Engineer, building a T-shaped skill set across GIS, remote sensing, spatial data engineering, Python, web GIS and GeoAI.</p></div>
+</div>
+<div class="sectionhead"><h2>Approach</h2></div>
+<div class="card"><p>I approach geospatial work as an end-to-end process: collect and assess data, establish a reproducible workflow, conduct spatial analysis, validate outputs and communicate findings clearly. My interests include environmental monitoring, coastal systems, spatial decision support and practical geospatial applications.</p></div>
+</section>
+
+<section id="projects" class="page">
+<div class="page-title"><div class="kicker">Selected work</div><h1>Projects</h1><p>Applied and academic projects demonstrating spatial problem framing, geospatial analysis and technical development.</p></div>
+<div class="grid">
+<div class="card"><div class="kicker">Case study</div><h3>GIS and Remote Sensing for Environmental Baseline Assessment: Proposed LAPSSET Corridor Oil Refinery</h3><p>Bargoni–Noju area, Lamu County, Kenya. Group 5 academic EIA assignment. Role: Group Leader and GIS & Remote Sensing Specialist.</p><p style="margin-top:15px"><a href="#" onclick="showPage('lapsset');return false">View detailed case study →</a></p></div>
+<div class="card"><div class="kicker">Ocean safety innovation</div><h3>SeaGuard Kilifi</h3><p>Team Blue Data Techs initiative investigating spatial invisibility in offshore emergency response and prototyping a GPS-enabled alert workflow.</p><p class="small">Prototype and simulation work; not represented as a fully deployed offshore safety service.</p></div>
+<div class="card"><div class="kicker">Field mapping</div><h3>Soil Biodiversity and Agro-ecosystem Mapping</h3><p>Field data support across 13 farms, including GPS track processing, farm boundary digitisation and acreage calculation using GIS workflows.</p></div>
+<div class="card"><div class="kicker">Environmental fieldwork</div><h3>Coastal and Landscape Field Support</h3><p>GPS support and field mapping experience contributing to geographic documentation and environmental research activities.</p></div>
+</div>
+</section>
+
+<section id="lapsset" class="page">
+<div class="page-title"><div class="kicker">Featured technical case study · Lamu County, Kenya</div><h1>GIS and Remote Sensing for Environmental Baseline Assessment</h1><p>Proposed LAPSSET Corridor Oil Refinery Project — Bargoni–Noju area, Lamu County, Kenya.</p></div>
+<div class="callout"><strong>Academic scope and limitation:</strong> This is an undergraduate EIA assignment and spatial baseline assessment. It is not a NEMA-approved assessment, statutory clearance, cadastral survey or confirmation of an approved construction footprint. The historical planning geometry is an indicative spatial reference.</div>
+<div class="projectmeta">
+<div class="card"><div class="kicker">Role</div><strong>Group Leader</strong><br><span class="small">GIS & Remote Sensing Specialist, Group 5</span></div>
+<div class="card"><div class="kicker">Study area</div><strong>Lamu County</strong><br><span class="small">Bargoni–Noju coastal area, Kenya</span></div>
+<div class="card"><div class="kicker">Toolchain</div><strong>QGIS · PyQGIS · GEE</strong><br><span class="small">GDAL/OGR · Sentinel-2 · DEM · LULC</span></div>
+</div>
+<div class="sectionhead"><h2>Project overview</h2></div>
+<div class="card"><p>The project applies GIS and remote sensing to establish a spatial baseline for environmental assessment in the proposed refinery study area. The workflow integrates administrative and planning reference data, satellite imagery, elevation, land-cover information, hydrography, settlements, infrastructure and coastal environmental datasets.</p></div>
+<div class="sectionhead"><h2>Spatial workflow</h2></div>
+<div class="grid two">
+<div class="card"><h3>1. Data acquisition and preparation</h3><p>Compile and assess spatial datasets; standardise coordinate reference systems; inspect geometry and attribute quality; define the study-area boundary and analytical extent.</p></div>
+<div class="card"><h3>2. Terrain and environmental analysis</h3><p>Process elevation and slope; derive Sentinel-2 NDVI and NDWI; interpret land-cover patterns and environmental sensitivity indicators.</p></div>
+<div class="card"><h3>3. Infrastructure and coastal context</h3><p>Review settlement, buildings, roads, hydrography and mangrove datasets to support spatial context and baseline interpretation.</p></div>
+<div class="card"><h3>4. Cartography and quality assurance</h3><p>Develop thematic map layouts, document sources and limitations, check spatial outputs and communicate findings in an academic EIA context.</p></div>
+</div>
+<div class="sectionhead"><h2>Key reported spatial outputs</h2><p>Values below are reported project outputs; they should be interpreted within the datasets, dates, processing methods and limitations documented in the technical report.</p></div>
+<div class="grid">
+<div class="card"><div class="stat">604,702 ha</div><div class="statlabel">Administrative analysis extent (reported union area)</div></div>
+<div class="card"><div class="stat">80.724%</div><div class="statlabel">Area with slope between 0° and 2°</div></div>
+<div class="card"><div class="stat">4,242 ha</div><div class="statlabel">Global Mangrove Watch 2025 mapped area (reported)</div></div>
+<div class="card"><div class="stat">39,858</div><div class="statlabel">OpenStreetMap building features (reported)</div></div>
+<div class="card"><div class="stat">3,527.6 km</div><div class="statlabel">Mapped road network length (reported)</div></div>
+<div class="card"><div class="stat">292</div><div class="statlabel">HydroRIVERS stream features (reported)</div></div>
+</div>
+<div class="sectionhead"><h2>Map gallery — nine core outputs</h2><p>Replace each placeholder with the corresponding exported map image. Keep map title, source, date and CRS visible in the final gallery.</p></div>
+<div class="grid two" id="mapGallery">
+<div class="card"><div class="mapbox"><div><strong>Map 01 — Administrative Location</strong>Place exported map image at assets/maps/map-01-administrative-location.png</div></div><h3>Administrative location</h3><p class="small">County and study-area geographic context.</p></div>
+<div class="card"><div class="mapbox"><div><strong>Map 02 — Project Site Context</strong>Place exported map image at assets/maps/map-02-project-site-context.png</div></div><h3>Project site context</h3><p class="small">Indicative historical planning reference and surrounding context.</p></div>
+<div class="card"><div class="mapbox"><div><strong>Map 03 — Elevation</strong>Place exported map image at assets/maps/map-03-elevation.png</div></div><h3>Elevation</h3><p class="small">Digital elevation model and terrain variation.</p></div>
+<div class="card"><div class="mapbox"><div><strong>Map 04 — Slope</strong>Place exported map image at assets/maps/map-04-slope.png</div></div><h3>Slope</h3><p class="small">Derived slope classes and terrain characteristics.</p></div>
+<div class="card"><div class="mapbox"><div><strong>Map 05 — Environmental Sensitivity</strong>Place exported map image at assets/maps/map-05-environmental-sensitivity.png</div></div><h3>Environmental sensitivity</h3><p class="small">Coastal and ecological sensitivity context.</p></div>
+<div class="card"><div class="mapbox"><div><strong>Map 06 — Settlement and Infrastructure</strong>Place exported map image at assets/maps/map-06-settlement-infrastructure.png</div></div><h3>Settlement and infrastructure</h3><p class="small">Mapped buildings, roads and places.</p></div>
+<div class="card"><div class="mapbox"><div><strong>Map 07 — Sentinel-2 NDVI</strong>Place exported map image at assets/maps/map-07-ndvi.png</div></div><h3>Vegetation index (NDVI)</h3><p class="small">Sentinel-2 vegetation condition indicator.</p></div>
+<div class="card"><div class="mapbox"><div><strong>Map 08 — Sentinel-2 NDWI</strong>Place exported map image at assets/maps/map-08-ndwi.png</div></div><h3>Water index (NDWI)</h3><p class="small">Sentinel-2 water/moisture-related spectral indicator.</p></div>
+<div class="card"><div class="mapbox"><div><strong>Map 09 — Dynamic World 2025 LULC</strong>Place exported map image at assets/maps/map-09-dynamic-world-lulc.png</div></div><h3>Land use and land cover</h3><p class="small">Dynamic World 2025 land-cover classification.</p></div>
+</div>
+<div class="sectionhead"><h2>Technical resources</h2></div>
+<div class="card">
+<div class="resource"><span><strong>PyQGIS workflows</strong><br><span class="small">Recovered and reconstructed scripts for spatial processing and map production.</span></span><span class="pill">Python</span></div>
+<div class="resource"><span><strong>Google Earth Engine workflows</strong><br><span class="small">JavaScript workflows supporting satellite imagery and environmental indices.</span></span><span class="pill">GEE</span></div>
+<div class="resource"><span><strong>Technical report</strong><br><span class="small">Academic EIA report and spatial baseline documentation.</span></span><span class="pill">PDF</span></div>
+</div>
+</section>
+
+<section id="geospatial" class="page">
+<div class="page-title"><div class="kicker">Methods and technology</div><h1>GIS and Remote Sensing</h1><p>Tools and methods used to collect, prepare, analyse and communicate spatial information.</p></div>
+<div class="grid">
+<div class="card"><h3>Geographic Information Systems</h3><p>Spatial data management, coordinate reference systems, vector and raster processing, geoprocessing, spatial overlays and thematic cartography.</p><div class="pills"><span class="pill">QGIS</span><span class="pill">ArcGIS</span><span class="pill">GDAL/OGR</span></div></div>
+<div class="card"><h3>Remote sensing</h3><p>Satellite imagery interpretation, Sentinel-2 processing, spectral indices, land-cover analysis and environmental monitoring.</p><div class="pills"><span class="pill">Google Earth Engine</span><span class="pill">NDVI</span><span class="pill">NDWI</span></div></div>
+<div class="card"><h3>Spatial automation</h3><p>Scripted geospatial processing, repeatable workflows, data validation and map production.</p><div class="pills"><span class="pill">Python</span><span class="pill">PyQGIS</span><span class="pill">JavaScript</span></div></div>
+<div class="card"><h3>Field data collection</h3><p>GPS-supported field data capture, track processing, digitising and spatial documentation.</p><div class="pills"><span class="pill">GPS</span><span class="pill">Field mapping</span></div></div>
+<div class="card"><h3>Spatial data engineering</h3><p>Interest in structured spatial datasets, data pipelines, reproducibility and the integration of geospatial data with software systems.</p></div>
+<div class="card"><h3>Web GIS and GeoAI</h3><p>Developing capability in interactive mapping, spatial applications, geospatial analytics and machine-learning applications for geographic data.</p></div>
+</div>
+</section>
+
+<section id="maps" class="page">
+<div class="page-title"><div class="kicker">Cartographic outputs</div><h1>Maps and Visualizations</h1><p>A curated gallery of thematic maps, remote-sensing outputs and spatial visualizations.</p></div>
+<div class="callout">The nine LAPSSET map slots are defined in the case study. Add your exported PNG/JPG map files to the assets/maps folder and update the corresponding image references before publishing.</div>
+<div class="grid two">
+<div class="card"><h3>Environmental baseline maps</h3><p>Administrative context, project-site context, elevation, slope and environmental sensitivity.</p></div>
+<div class="card"><h3>Earth observation maps</h3><p>Sentinel-2 NDVI, Sentinel-2 NDWI and Dynamic World land-use/land-cover classification.</p></div>
+</div>
+</section>
+
+<section id="resources" class="page">
+<div class="page-title"><div class="kicker">Reproducibility</div><h1>Code and Technical Resources</h1><p>Geospatial scripts, processing workflows, documentation and project repositories.</p></div>
+<div class="grid two">
+<div class="card"><h3>Python and PyQGIS</h3><p>Recovered canonical scripts and reconstructed workflows supporting geospatial processing, analysis and cartographic production.</p><p class="small">Add your script archive or GitHub repository URL here.</p></div>
+<div class="card"><h3>Google Earth Engine</h3><p>JavaScript workflows for satellite imagery processing and environmental analysis.</p><p class="small">Add your GEE script links or repository URL here.</p></div>
+<div class="card"><h3>Project documentation</h3><p>Technical report, methodology notes, data-source register and map documentation.</p><p class="small">Add a shareable Google Drive or public document link here.</p></div>
+<div class="card"><h3>Data and workflow transparency</h3><p>Document data provenance, processing dates, CRS, quality checks, known limitations and whether each output is original, reconstructed, simulated or validated.</p></div>
+</div>
+</section>
+
+<section id="contact" class="page">
+<div class="page-title"><div class="kicker">Professional profile</div><h1>Skills and Contact</h1><p>Core competencies and professional areas of interest.</p></div>
+<div class="grid two">
+<div class="card"><h3>Technical competencies</h3><ul class="clean"><li>GIS analysis and thematic cartography</li><li>Remote sensing and satellite image interpretation</li><li>QGIS and ArcGIS workflows</li><li>Python and PyQGIS geospatial automation</li><li>Google Earth Engine JavaScript</li><li>GPS field data collection and processing</li><li>Spatial data quality assessment</li><li>Environmental and coastal mapping</li></ul></div>
+<div class="card"><h3>Professional interests</h3><ul class="clean"><li>Geospatial solutions engineering</li><li>Spatial data engineering</li><li>Earth observation and environmental monitoring</li><li>Web GIS and interactive spatial systems</li><li>GeoAI and machine learning</li><li>Coastal and marine applications</li></ul></div>
+</div>
+<div class="sectionhead"><h2>Contact</h2></div>
+<div class="card"><p>For academic, geospatial, research and collaboration enquiries, connect through the professional channels below.</p>
+<div class="resource"><strong>LinkedIn</strong><span class="small">Add your LinkedIn profile URL</span></div>
+<div class="resource"><strong>Email</strong><span class="small">Add your professional email address</span></div>
+<div class="resource"><strong>GitHub</strong><span class="small">Add your GitHub profile or portfolio repository</span></div>
+<p class="small">Replace the contact placeholders with public professional links before publishing. Do not publish private contact details unintentionally.</p></div>
+</section>
+</main>
+<footer><strong>Victor Wanga Opemba</strong> · Aspiring Geospatial Solutions Engineer<br>Geography · GIS · Remote Sensing · Spatial Data Engineering<br><span class="small" style="color:#b9cbd7">Pwani University, Kenya</span></footer>
+<script>
+function showPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id || (id==='lapsset'&&b.dataset.page==='projects')));
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+</script>
+</body></html>
