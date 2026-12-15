@@ -1,156 +1,92 @@
-# Victor Wanga Opemba | Geospatial Portfolio
+VICTOR WANGA OPEMBA | GEOSPATIAL PORTFOLIO
 
-**Geospatial Analysis | Remote Sensing | Spatial Data Engineering | Web GIS**
+GIS | REMOTE SENSING | SPATIAL DATA ENGINEERING | WEB GIS
 
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Website-136C80?style=for-the-badge)](https://opembawanga.github.io/victor-wanga-geospatial-portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-0F2642?style=for-the-badge&logo=github)](https://github.com/opembawanga)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/opemba-victor-89a8ba352/)
+Portfolio: https://opembawanga.github.io/victor-wanga-geospatial-portfolio/
 
-## Overview
+GitHub: https://github.com/opembawanga
 
-This repository contains the source code, cartographic outputs and project documentation for my personal geospatial portfolio.
+Email: opembavictor@gmail.com
 
-I am a Bachelor of Science in Geography and GIS student at Pwani University, Kenya, developing practical capabilities in Geographic Information Systems, Remote Sensing, spatial data processing, geospatial programming and spatial data visualization.
+OVERVIEW
 
-The portfolio documents selected academic, technical and applied geospatial projects. It demonstrates how I acquire, process, analyse and communicate geographic information to investigate environmental, coastal and infrastructure-related challenges.
+This repository contains the source files, spatial outputs and supporting resources for my geospatial portfolio. It documents selected academic, technical and innovation projects demonstrating the application of Geographic Information Systems, Remote Sensing and spatial data analysis to environmental and real-world challenges.
 
-**Collect accurately. Process systematically. Communicate spatially.**
+PROJECTS
 
-## Portfolio Objectives
+1. GIS AND REMOTE SENSING FOR ENVIRONMENTAL BASELINE ASSESSMENT: LAPSSET OIL REFINERY, LAMU COUNTY
 
-The portfolio is designed to:
+An academic Environmental Impact Assessment project focused on developing a spatial baseline for a proposed oil refinery in Lamu County, Kenya.
 
-- Document practical GIS and Remote Sensing projects.
-- Showcase thematic maps and spatial analysis outputs.
-- Demonstrate geospatial data processing and automation workflows.
-- Explain the methodologies behind selected spatial projects.
-- Present technical capabilities and the tools used to produce geospatial outputs.
-- Provide an accessible professional platform for academic, research and industry engagement.
+My contribution:
+- Developed GIS workflows for environmental and spatial baseline assessment.
+- Processed Sentinel-2 imagery and derived vegetation and water indices.
+- Analysed land cover using Google Earth Engine and Dynamic World.
+- Processed elevation and terrain data to assess topography and slope.
+- Integrated roads, buildings, settlements and hydrographic datasets.
+- Compiled thematic maps and spatial statistics using QGIS and PyQGIS.
 
-## Featured Projects
+2. SEAGUARD KILIFI | TEAM BLUE DATA
 
-### 1. LAPSSET Oil Refinery Environmental Baseline Assessment
+A geospatial innovation initiative addressing the challenge of emergency location communication among artisanal fishers in Kilifi County.
 
-**Location:** Bargoni/Baragoni–Noju, Lamu County, Kenya.
+My contribution:
+- Led the spatial component of the project.
+- Applied georeferencing techniques to an existing BMU-provided image, used with permission.
+- Used spatial buffering to represent and communicate relevant geographic coverage.
+- Contributed to the development of a geospatial approach to maritime emergency response.
 
-An academic Environmental Impact Assessment project focusing on GIS and Remote Sensing applications for environmental baseline assessment.
+3. KILIFI SOIL BIODIVERSITY AND AGRO-ECOSYSTEM MAPPING
 
-My contribution involved spatial data acquisition, satellite imagery processing, terrain analysis, land-cover assessment, infrastructure mapping, mangrove dataset comparison and thematic cartography.
+A farm-level spatial documentation exercise involving 13 farms, undertaken with the Department of Biology, Pwani University.
 
-**Key methods and outputs:**
-- Sentinel-2 image processing.
-- NDVI and NDWI computation.
-- Dynamic World land-cover analysis.
-- DEM and slope analysis.
-- Infrastructure and hydrographic mapping.
-- Mangrove spatial dataset comparison.
-- PyQGIS cartographic automation.
+My contribution:
+- Processed Garmin GPS GPX data.
+- Converted GPS records into spatial farm polygons using PyQGIS.
+- Calculated farm areas using the WGS 84 coordinate reference system.
+- Prepared regional inset maps and national locator layouts.
+- Produced cartographic outputs for research documentation and publication.
 
-### 2. SeaGuard Kilifi
+4. SHIMBA HILLS PETRIFIED FOREST GPS SUPPORT
 
-**Location:** Kilifi Old Ferry, Kilifi County, Kenya.
+A field-based GPS support activity involving spatial location documentation at Shimba Hills Petrified Forest.
 
-A geospatial innovation project addressing the challenges of maritime emergency communication and location awareness affecting artisanal fishing communities.
+My contribution:
+- Supported GPS-based field location recording.
+- Assisted with spatial documentation of field observations.
+- Applied practical geographic positioning skills in a field research setting.
 
-My role as Lead Innovator and Spatial Lead within Team Blue Data includes contributing to the spatial dimension of the project.
+TECHNICAL SKILLS AND TOOLS
 
-The mapping work includes the use of an existing BMU image, acquired with consent, georeferencing and buffer-based spatial analysis to develop a geographic representation for the project.
+GIS and Cartography
+QGIS, ArcGIS, spatial analysis, georeferencing, buffering, map production and coordinate reference systems.
 
-SeaGuard is being developed to complement existing emergency response systems and local responders.
+Remote Sensing
+Sentinel-2, Google Earth Engine, NDVI, NDWI, land-cover classification and terrain analysis.
 
-### 3. Kilifi Soil Biodiversity and Agro-ecosystem Mapping
+Programming and Spatial Data Processing
+Python, PyQGIS, GDAL/OGR and JavaScript.
 
-A field-based spatial mapping exercise involving 13 farms.
+Spatial Data and Web Technologies
+GeoPackage, shapefiles, GeoJSON, HTML, CSS, JavaScript and GitHub Pages.
 
-The workflow included Garmin GPX data processing, GPS-derived polygon construction using PyQGIS, WGS84 area calculations and cartographic layout production.
+REPOSITORY PURPOSE
 
-The outputs included farm-level spatial representations, regional insets and national locator maps.
+This repository serves as a technical record of selected geospatial projects, workflows, maps and supporting resources. It demonstrates practical experience in spatial data acquisition, processing, analysis, visualisation and communication.
 
-**Institutional context:** Department of Biology, Pwani University.
+ACADEMIC AND PROJECT DISCLAIMER
 
-### 4. Shimba Hills Petrified Forest GPS Support
+Academic analyses and project outputs are presented for educational, research and portfolio demonstration purposes. They should not be interpreted as statutory approvals, certified surveys, regulatory clearances or official operational datasets unless explicitly stated.
 
-A field-based geographic data support activity involving GPS positioning and spatial documentation of locations within the Shimba Hills Petrified Forest area.
+CONTACT
 
-The work contributed to geographic referencing and field-based spatial information collection.
+Victor Wanga Opemba
 
-## Technical Stack
+BSc Geography and GIS Student
+Pwani University
 
-| Category | Technologies |
-|---|---|
-| Desktop GIS | QGIS, ArcGIS |
-| Remote Sensing | Google Earth Engine, Sentinel-2, Dynamic World |
-| Geospatial Processing | GDAL/OGR |
-| Geospatial Programming | Python, PyQGIS |
-| Spatial Data Acquisition | GPS/GNSS, Garmin GPX |
-| Cartography | QGIS Print Layouts |
-| Web Technologies | HTML, CSS, JavaScript, GitHub Pages |
+Email: opembavictor@gmail.com
 
-## Repository Structure
+LinkedIn: https://www.linkedin.com/in/opemba-victor-89a8ba352/
 
-```text
-victor-wanga-geospatial-portfolio/
-│
-├── index.html
-│
-├── assets/
-│   ├── maps/
-│   │   ├── LAPSSET map outputs
-│   │   ├── SeaGuard Kilifi map
-│   │   └── Other project maps
-│   │
-│   ├── images/
-│   └── documents/
-│
-├── README.md
-└── other project resources
-```
-
-*The structure above is illustrative. Refer to the actual repository for the current filenames and folders.*
-
-## Website Technologies
-
-The portfolio website uses:
-
-- HTML5 for content structure.
-- CSS3 for layout, styling and responsive presentation.
-- JavaScript for navigation and interactive elements.
-- GitHub Pages for static website hosting.
-
-The interface is designed to support desktop, tablet and mobile screens.
-
-## Accessing the Portfolio
-
-**Live website:**  
-https://opembawanga.github.io/victor-wanga-geospatial-portfolio/
-
-**Source repository:**  
-https://github.com/opembawanga/victor-wanga-geospatial-portfolio
-
-The repository provides access to the portfolio source code and available project assets.
-
-## Academic and Project Disclaimer
-
-Some projects presented here are academic exercises, research support activities or developing innovation prototypes.
-
-The LAPSSET environmental baseline assessment is an academic project and does not constitute statutory environmental approval, NEMA clearance, a cadastral survey or an officially approved project footprint.
-
-SeaGuard Kilifi is a developing innovation initiative. Its presentation does not imply full operational deployment or validated offshore rescue performance.
-
-Project findings should be interpreted within the limitations of their respective datasets, methodologies and project stages.
-
-## About
-
-**Victor Wanga Opemba**  
-BSc Geography and GIS Student  
-Pwani University, Kenya
-
-Aspiring Geospatial Solutions Engineer with interests in GIS, Remote Sensing, spatial data engineering, Web GIS and GeoAI.
-
-- **Email:** opembavictor@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/opemba-victor-89a8ba352/
-- **GitHub:** https://github.com/opembawanga
-
----
-
-*Collect accurately. Process systematically. Communicate spatially.*
+GitHub: https://github.com/opembawanga
