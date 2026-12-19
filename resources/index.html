@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code & Technical Resources | Victor Wanga Opemba</title>
+  <meta name="description" content="Public Geospatial Works repository containing 20 reconstructed PyQGIS scripts, 4 Google Earth Engine workflows, GDAL/OGR references, and testing status documentation.">
+  <link rel="canonical" href="https://opembawanga.github.io/victor-wanga-geospatial-portfolio/resources/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230f2336'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23f4f1ea' stroke-width='2'/%3E%3Cpolygon points='16,7 19,16 16,14 13,16' fill='%23c04e2b'/%3E%3Cpolygon points='16,25 19,16 16,18 13,16' fill='%23f4f1ea'/%3E%3C/svg%3E">
+  <meta property="og:title" content="Code & Technical Resources | Victor Wanga Opemba">
+  <meta property="og:description" content="Public Geospatial Works repository containing 20 reconstructed PyQGIS scripts, 4 Google Earth Engine workflows, GDAL/OGR references, and testing status documentation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://opembawanga.github.io/victor-wanga-geospatial-portfolio/resources/">
+  <meta property="og:image" content="https://opembawanga.github.io/victor-wanga-geospatial-portfolio/assets/images/maps/lamu_environmental_sensitivity.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-name">Victor Wanga Opemba</span>
+        <span class="brand-sub">Geospatial Atlas &amp; Portfolio</span>
+      </a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+      <a href="../projects/index.html">Projects</a>
+      <a href="../maps/index.html">Maps</a>
+      <a href="../capabilities/index.html">Capabilities</a>
+      <a href="../resources/index.html" aria-current="page">Code &amp; Resources</a>
+      <a href="../about/index.html">About</a>
+      <a href="../contact/index.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Home</a> / Code &amp; Resources</div>
+        <span class="kicker">Open Technical Reference</span>
+        <h1>Geospatial Works Repository</h1>
+        <p class="lead">Code and documentation are intentionally separated from this portfolio website repository into the public <a href="https://github.com/opembawanga/victor-wanga-geospatial-works" target="_blank" rel="noopener noreferrer">victor-wanga-geospatial-works</a> repository.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="callout callout-warn">
+          <div class="callout-title">Provenance &amp; Verification Transparency</div>
+          <p>All <strong>20 PyQGIS</strong> and <strong>4 Google Earth Engine</strong> scripts in the public repository are <strong>Reconstructed Reference Implementations</strong> written from documented LAPSSET methods. They are <strong>not</strong> recovered original production scripts and are <strong>not</strong> independently validated production systems. Static syntax checks passed (<span class="mono">py_compile</span>, <span class="mono">node --check</span>); live QGIS 3.34+ and authenticated Earth Engine execution require user-supplied datasets and remain documented in <span class="mono">TESTING_STATUS.md</span>.</p>
+        </div>
+
+        <div class="grid-3" style="margin-top:26px;">
+          <div class="card card-white card-accent-blue">
+            <div class="card-meta mono">pyqgis/</div>
+            <h3>20 PyQGIS Scripts</h3>
+            <p class="muted">Workflows <span class="mono">01</span> to <span class="mono">16</span> and <span class="mono">18</span> to <span class="mono">21</span> (workflow <span class="mono">17</span> intentionally omitted). Covers administrative mapping, Dynamic World LULC, mask-corrected statistics, HydroRIVERS, protected areas, GMW 2020/2025, WWF/KMFRI/KFS mangroves, Go Blue benthic habitats, sensitivity overlay, QA auditing, Copernicus GLO-30 DSM, Sentinel-2 indices, OSM inventory, and print layouts.</p>
+            <div class="card-footer">
+              <a class="btn btn-secondary btn-sm" href="https://github.com/opembawanga/victor-wanga-geospatial-works/tree/main/pyqgis" target="_blank" rel="noopener noreferrer">Browse pyqgis/ ↗</a>
+            </div>
+          </div>
+
+          <div class="card card-white card-accent-green">
+            <div class="card-meta mono">gee-javascript/</div>
+            <h3>4 Earth Engine Workflows</h3>
+            <p class="muted">Public dataset implementations for Sentinel-2 NDVI (<span class="mono">COPERNICUS/S2_SR_HARMONIZED</span>), McFeeters NDWI, Copernicus GLO-30 DSM (<span class="mono">COPERNICUS/DEM/GLO30</span>), and supplementary FABDEM bare-earth DTM (<span class="mono">CC BY-NC-SA 4.0</span>). Includes empty-collection guards and reflectance-only scaling.</p>
+            <div class="card-footer">
+              <a class="btn btn-secondary btn-sm" href="https://github.com/opembawanga/victor-wanga-geospatial-works/tree/main/gee-javascript" target="_blank" rel="noopener noreferrer">Browse gee-javascript/ ↗</a>
+            </div>
+          </div>
+
+          <div class="card card-white card-accent-orange">
+            <div class="card-meta mono">gdal-ogr/ &amp; documentation/</div>
+            <h3>Docs &amp; CLI Guides</h3>
+            <p class="muted">Includes <span class="mono">GDAL_OGR_WORKFLOWS.md</span>, <span class="mono">DATA_SOURCES.md</span>, <span class="mono">WORKFLOW_GUIDE.md</span>, <span class="mono">RECONSTRUCTION_NOTES.md</span>, and <span class="mono">TESTING_STATUS.md</span> covering licences, redistribution restrictions, CRS selection, and known limitations.</p>
+            <div class="card-footer">
+              <a class="btn btn-secondary btn-sm" href="https://github.com/opembawanga/victor-wanga-geospatial-works/tree/main/documentation" target="_blank" rel="noopener noreferrer">Browse documentation/ ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:26px;">
+          <div class="callout-title">Note on GPX-to-Polygon Automation</div>
+          <p>The Kilifi Soil Biodiversity field mapping project involved converting Garmin GPS GPX tracks into validated farm polygons in QGIS/PyQGIS. However, <strong>no public GPX-to-polygon script is currently published</strong> in <span class="mono">victor-wanga-geospatial-works</span>.</p>
+        </div>
+
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://github.com/opembawanga/victor-wanga-geospatial-works" target="_blank" rel="noopener noreferrer">Open victor-wanga-geospatial-works on GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Victor Wanga Opemba</strong>
+        <p>B.Sc. Geography &amp; GIS Student, Pwani University &middot; Collect accurately. Process systematically. Communicate spatially.</p>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link" href="mailto:opembavictor@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg><span>opembavictor@gmail.com</span></a>
+        <a class="footer-link" href="https://linkedin.com/in/opemba-victor-89a8ba352/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg><span>Victor Wanga Opemba</span></a>
+        <a class="footer-link" href="https://github.com/opembawanga/victor-wanga-geospatial-works" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1.1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg><span>Geospatial Works</span></a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
